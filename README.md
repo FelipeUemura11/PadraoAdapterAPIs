@@ -1,16 +1,20 @@
-# PadraoAdapterAPIs
-Objetivo
-Implementar um sistema unificado de gerenciamento de redes sociais utilizando o padrão Adapter, demonstrando competência em design de software, tratamento de complexidades de integração e criação de arquiteturas flexíveis para APIs heterogêneas.
+# Sistema de Integração de APIs de Mídia Social com Padrão Adapter
 
-Contexto do Problema
-Você foi contratado para desenvolver um sistema de agendamento e publicação de conteúdo para uma agência de marketing que precisa gerenciar múltiplas redes sociais. Cada plataforma possui APIs, modelos de dados e protocolos de autenticação diferentes. O sistema precisa oferecer uma interface unificada.
+## 📋 Objetivo
+Implementar um sistema unificado de gerenciamento de redes sociais utilizando o **padrão Adapter**, demonstrando competência em design de software, tratamento de complexidades de integração e criação de arquiteturas flexíveis para APIs heterogêneas.
 
-Arquitetura do Sistema
-Inclui APIs simuladas de plataformas (Twitter, Instagram, LinkedIn, TikTok), interface unificada (GerenciadorMidiaSocial), e modelos de dados (Conteudo, Publicacao, Estatisticas, etc.).
 
-Tarefas de Implementação
-Tarefa 1: Implementação dos Adapters Principais
+### 1. **Adapter Pattern**
+- **Objetivo**: Unificar APIs heterogêneas sob uma interface comum
+- **Implementação**: Cada adapter traduz a interface específica da plataforma para `RedeSocialAdapter`
 
-Tarefa 2: Sistema de Resposta Unificado
 
-Tarefa 3: Social Media Factory com Configuração Dinâmica
+### 2. **Factory Method Pattern**
+- **Objetivo**: Criação dinâmica de adapters com configuração flexível
+- **Implementação**: `RedeSocialFactory` cria adapters baseado em tipo e configuração
+
+### 3. **Strategy Pattern**
+- **Objetivo**: Troca dinâmica entre diferentes plataformas
+- **Implementação**: `GerenciadorMidiaSocial` permite selecionar plataformas em tempo de execução
+
+
